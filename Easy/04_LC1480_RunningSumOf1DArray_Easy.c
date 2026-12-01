@@ -13,5 +13,5 @@ int maximumWealth(int** accounts, int accountsSize, int* accountsColSize)
             max = sum;
     }
 
-    return max;
+  return max;
 }
