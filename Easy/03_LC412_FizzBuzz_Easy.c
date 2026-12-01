@@ -1,5 +1,5 @@
 char** fizzBuzz(int n, int* returnSize) {
-     char** ans = malloc(n * sizeof(char*));
+     char** ans = malloc(n * sizeof(char*)); 
     *returnSize = n;
 
     for(int i = 1; i <= n; i++)
