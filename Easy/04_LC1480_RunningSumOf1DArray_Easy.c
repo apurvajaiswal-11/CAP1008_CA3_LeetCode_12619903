@@ -1,4 +1,5 @@
-int maximumWealth(int** accounts, int accountsSize, int* accountsColSize) {
+int maximumWealth(int** accounts, int accountsSize, int* accountsColSize) 
+{
       int max = 0;
 
     for(int i = 0; i < accountsSize; i++)
