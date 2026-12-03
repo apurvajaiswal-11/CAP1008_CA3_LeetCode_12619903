@@ -1,3 +1,4 @@
+// Some doubt created by AI not me 
 bool isPalindrome(char* s)
 {
     int i = 0, j = strlen(s) - 1;
