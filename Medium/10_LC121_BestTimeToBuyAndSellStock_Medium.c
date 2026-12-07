@@ -1,3 +1,4 @@
+//day-07/12/26
 int maxProfit(int* prices, int pricesSize) {
     int min = prices[0], profit = 0;
 
